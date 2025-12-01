@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ngingingi</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      background: white;
+    }
+
+    
+    span {
+      display: block;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+   
+    .top-wrapper {
+      display: grid;
+      grid-template-columns: 3fr 2fr 1fr;
+      gap: 10px;
+      padding: 10px;
+      border: 2px solid #000;
+      background: blue;
+      height: 80px;
+    }
+
+    .top-box {
+      border: 2px solid #000;
+    }
+
+    
+    .middle-wrapper {
+      display: flex;
+      gap: 10px;
+    }
+
+    .side-column {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .side-box {
+      height: 80px;
+      border: 2px solid #000;
+      background: red;
+    }
+
+    .center-box {
+      flex: 1;
+      height: 268px;
+      border: 2px solid #000;
+      background: yellow;
+    }
+  </style>
+</head>
+
+<body>
+
+  <span class="container">
+
+    
+    <span class="top-wrapper">
+      <span class="top-box"></span>
+      <span class="top-box"></span>
+      <span class="top-box"></span>
+    </span>
+
+    
+    <span class="middle-wrapper">
+      <span class="side-column">
+        <span class="side-box"></span>
+        <span class="side-box"></span>
+        <span class="side-box"></span>
+      </span>
+
+      <span class="center-box"></span>
+
+      <span class="side-column">
+        <span class="side-box"></span>
+        <span class="side-box"></span>
+        <span class="side-box"></span>
+      </span>
+    </span>
+
+  </span>
+
+</body>
+</html>
